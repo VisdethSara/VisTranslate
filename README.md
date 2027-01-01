@@ -98,19 +98,25 @@ Restart the application after updating. Follow any additional migration instruct
 
 ## Development
 
-### Project Structure
+## Project Structure
 
 | Path | Description |
 |---|---|
-| `backend/` | Python backend |
+| `backend/` | Python backend and inference services |
 | `backend/models/` | Local language identification models |
 | `backend/main.py` | FastAPI application |
-| `backend/TestAPI.py` | API testing |
-| `backend/translate_languages.json` | Language configuration |
-| `API.js` | Frontend API communication |
-| `chat.html` | Chat interface |
-| `translate.html` | Translation interface |
-| `style.css` | Interface styling |
+| `backend/TestAPI.py` | API testing utility |
+| `backend/translate_languages.json` | Supported language definitions |
+| `frontend/` | Web interface |
+| `frontend/assets/` | Static frontend assets |
+| `frontend/css/` | Interface styling |
+| `frontend/js/api.js` | Shared API communication |
+| `frontend/js/chat.js` | Chat interface logic |
+| `frontend/js/translate.js` | Translation interface logic |
+| `frontend/js/script.js` | Legacy JavaScript implementation |
+| `requirements.txt` | Python dependencies |
+| `LICENSE` | Application license |
+| `THIRD_PARTY_NOTICES.md` | Third-party licensing information |
 
 ### Testing
 

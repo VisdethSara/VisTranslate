@@ -27,10 +27,6 @@ async function loadLanguages() {
             toSelect.appendChild(toOption);
         }
 
-        // Default languages
-        fromSelect.value = "Chinese";
-        toSelect.value = "English";
-
     } catch (error) {
         console.error("Failed to load languages:", error);
     }

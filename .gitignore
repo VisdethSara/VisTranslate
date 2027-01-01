@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Model weights
+backend/models/*.bin
+backend/models/*.gguf
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

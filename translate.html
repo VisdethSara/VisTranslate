@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VisTranslate</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./translate.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="./index.html">VisTranslate</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="./index.html">Home</a>
+            <a href="./translate.html" aria-current="page">Translate</a>
+            <a href="./chat.html">Chat</a>
+        </nav>
+    </header>
+    <form id="textTranslation">
+        <div class="language-bar">
+            <div class="language-control">
+                <label for="from_lang">From:</label>
+                <select id="from_lang" name="from_lang" required>
+                    <option value="">Detect language</option>
+                </select>
+            </div>
+
+            <div class="language-control">
+                <label for="to_lang">To:</label>
+                <select id="to_lang" name="to_lang" required>
+                    <option value="">Detect language</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="translation-grid">
+            <section class="panel">
+                <textarea id="message" name="message" placeholder="Start typing to translate" required></textarea>
+            </section>
+
+            <section class="panel">
+                <label for="translation">Translation</label>
+                <textarea id="translation" readonly placeholder="Translation will appear here..."></textarea>
+            </section>
+        </div>
+    </form>
+    <footer>
+        Powered by Index-Translate-9B - Ollama
+    </footer>
+
+</body>
+
+</html>

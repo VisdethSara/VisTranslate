@@ -1,0 +1,618 @@
+{
+  "model": "Index-Translate-9B",
+  "source": "https://arxiv.org/pdf/2609.40181",
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "alternateCodes": [
+        "eng_Latn"
+      ]
+    },
+    {
+      "code": "zh",
+      "name": "Chinese",
+      "alternateCodes": [
+        "zho_Hans"
+      ]
+    },
+    {
+      "code": "de",
+      "name": "German"
+    },
+    {
+      "code": "fr",
+      "name": "French"
+    },
+    {
+      "code": "es",
+      "name": "Spanish"
+    },
+    {
+      "code": "ja",
+      "name": "Japanese"
+    },
+    {
+      "code": "ko",
+      "name": "Korean"
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese"
+    },
+    {
+      "code": "ru",
+      "name": "Russian"
+    },
+    {
+      "code": "ar",
+      "name": "Arabic"
+    },
+    {
+      "code": "it",
+      "name": "Italian"
+    },
+    {
+      "code": "nl",
+      "name": "Dutch"
+    },
+    {
+      "code": "pl",
+      "name": "Polish"
+    },
+    {
+      "code": "ro",
+      "name": "Romanian"
+    },
+    {
+      "code": "sv",
+      "name": "Swedish"
+    },
+    {
+      "code": "tr",
+      "name": "Turkish"
+    },
+    {
+      "code": "hi",
+      "name": "Hindi"
+    },
+    {
+      "code": "vi",
+      "name": "Vietnamese"
+    },
+    {
+      "code": "th",
+      "name": "Thai"
+    },
+    {
+      "code": "id",
+      "name": "Indonesian"
+    },
+    {
+      "code": "ms",
+      "name": "Malay"
+    },
+    {
+      "code": "fil",
+      "name": "Filipino"
+    },
+    {
+      "code": "ukr_Cyrl",
+      "name": "Ukrainian"
+    },
+    {
+      "code": "fas_Arab",
+      "name": "Persian",
+      "alternateCodes": [
+        "pes_Arab"
+      ]
+    },
+    {
+      "code": "ces_Latn",
+      "name": "Czech"
+    },
+    {
+      "code": "ell_Grek",
+      "name": "Greek"
+    },
+    {
+      "code": "dan_Latn",
+      "name": "Danish"
+    },
+    {
+      "code": "hun_Latn",
+      "name": "Hungarian"
+    },
+    {
+      "code": "fin_Latn",
+      "name": "Finnish"
+    },
+    {
+      "code": "nob_Latn",
+      "name": "Norwegian Bokmål"
+    },
+    {
+      "code": "slk_Latn",
+      "name": "Slovak"
+    },
+    {
+      "code": "bul_Cyrl",
+      "name": "Bulgarian"
+    },
+    {
+      "code": "bos_Latn",
+      "name": "Bosnian"
+    },
+    {
+      "code": "cat_Latn",
+      "name": "Catalan"
+    },
+    {
+      "code": "ben_Beng",
+      "name": "Bengali"
+    },
+    {
+      "code": "heb_Hebr",
+      "name": "Hebrew"
+    },
+    {
+      "code": "lit_Latn",
+      "name": "Lithuanian"
+    },
+    {
+      "code": "slv_Latn",
+      "name": "Slovenian"
+    },
+    {
+      "code": "ekk_Latn",
+      "name": "Estonian"
+    },
+    {
+      "code": "als_Latn",
+      "name": "Albanian"
+    },
+    {
+      "code": "lvs_Latn",
+      "name": "Latvian"
+    },
+    {
+      "code": "azj_Latn",
+      "name": "Azerbaijani"
+    },
+    {
+      "code": "hrv_Latn",
+      "name": "Croatian"
+    },
+    {
+      "code": "tam_Taml",
+      "name": "Tamil"
+    },
+    {
+      "code": "npi_Deva",
+      "name": "Nepali"
+    },
+    {
+      "code": "urd_Arab",
+      "name": "Urdu (Arabic script)"
+    },
+    {
+      "code": "mkd_Cyrl",
+      "name": "Macedonian"
+    },
+    {
+      "code": "srp_Cyrl",
+      "name": "Serbian (Cyrillic)"
+    },
+    {
+      "code": "mar_Deva",
+      "name": "Marathi"
+    },
+    {
+      "code": "kat_Geor",
+      "name": "Georgian"
+    },
+    {
+      "code": "mal_Mlym",
+      "name": "Malayalam"
+    },
+    {
+      "code": "kaz_Cyrl",
+      "name": "Kazakh"
+    },
+    {
+      "code": "isl_Latn",
+      "name": "Icelandic"
+    },
+    {
+      "code": "glg_Latn",
+      "name": "Galician"
+    },
+    {
+      "code": "kan_Knda",
+      "name": "Kannada"
+    },
+    {
+      "code": "ary_Arab",
+      "name": "Moroccan Arabic"
+    },
+    {
+      "code": "guj_Gujr",
+      "name": "Gujarati"
+    },
+    {
+      "code": "bel_Cyrl",
+      "name": "Belarusian"
+    },
+    {
+      "code": "afr_Latn",
+      "name": "Afrikaans"
+    },
+    {
+      "code": "hye_Armn",
+      "name": "Armenian"
+    },
+    {
+      "code": "khk_Cyrl",
+      "name": "Mongolian"
+    },
+    {
+      "code": "khm_Khmr",
+      "name": "Khmer"
+    },
+    {
+      "code": "eus_Latn",
+      "name": "Basque"
+    },
+    {
+      "code": "mya_Mymr",
+      "name": "Burmese"
+    },
+    {
+      "code": "lat_Latn",
+      "name": "Latin"
+    },
+    {
+      "code": "uzn_Cyrl",
+      "name": "Uzbek (Cyrillic)"
+    },
+    {
+      "code": "tel_Telu",
+      "name": "Telugu"
+    },
+    {
+      "code": "ory_Orya",
+      "name": "Odia"
+    },
+    {
+      "code": "nno_Latn",
+      "name": "Norwegian Nynorsk"
+    },
+    {
+      "code": "uzn_Latn",
+      "name": "Uzbek (Latin)"
+    },
+    {
+      "code": "swh_Latn",
+      "name": "Swahili"
+    },
+    {
+      "code": "sin_Sinh",
+      "name": "Sinhala"
+    },
+    {
+      "code": "kir_Cyrl",
+      "name": "Kyrgyz"
+    },
+    {
+      "code": "som_Latn",
+      "name": "Somali"
+    },
+    {
+      "code": "pan_Guru",
+      "name": "Punjabi"
+    },
+    {
+      "code": "arz_Arab",
+      "name": "Egyptian Arabic"
+    },
+    {
+      "code": "cym_Latn",
+      "name": "Welsh"
+    },
+    {
+      "code": "nrm_Latn",
+      "name": "Norman"
+    },
+    {
+      "code": "pbt_Arab",
+      "name": "Pashto"
+    },
+    {
+      "code": "gle_Latn",
+      "name": "Irish"
+    },
+    {
+      "code": "srp_Latn",
+      "name": "Serbian (Latin)"
+    },
+    {
+      "code": "hau_Latn",
+      "name": "Hausa"
+    },
+    {
+      "code": "ckb_Arab",
+      "name": "Central Kurdish"
+    },
+    {
+      "code": "mlt_Latn",
+      "name": "Maltese"
+    },
+    {
+      "code": "yue_Hani",
+      "name": "Cantonese",
+      "alternateCodes": [
+        "yue_Hant"
+      ]
+    },
+    {
+      "code": "tgk_Cyrl",
+      "name": "Tajik"
+    },
+    {
+      "code": "kmr_Latn",
+      "name": "Northern Kurdish"
+    },
+    {
+      "code": "bew_Latn",
+      "name": "Betawi"
+    },
+    {
+      "code": "amh_Ethi",
+      "name": "Amharic"
+    },
+    {
+      "code": "lao_Laoo",
+      "name": "Lao"
+    },
+    {
+      "code": "ltz_Latn",
+      "name": "Luxembourgish"
+    },
+    {
+      "code": "fry_Latn",
+      "name": "Frisian"
+    },
+    {
+      "code": "div_Thaa",
+      "name": "Dhivehi"
+    },
+    {
+      "code": "epo_Latn",
+      "name": "Esperanto"
+    },
+    {
+      "code": "kin_Latn",
+      "name": "Kinyarwanda"
+    },
+    {
+      "code": "ars_Arab",
+      "name": "Najdi Arabic"
+    },
+    {
+      "code": "fao_Latn",
+      "name": "Faroese"
+    },
+    {
+      "code": "plt_Latn",
+      "name": "Malagasy"
+    },
+    {
+      "code": "asm_Beng",
+      "name": "Assamese"
+    },
+    {
+      "code": "snd_Arab",
+      "name": "Sindhi"
+    },
+    {
+      "code": "xho_Latn",
+      "name": "Xhosa"
+    },
+    {
+      "code": "tuk_Latn",
+      "name": "Turkmen"
+    },
+    {
+      "code": "hat_Latn",
+      "name": "Haitian Creole"
+    },
+    {
+      "code": "gla_Latn",
+      "name": "Scottish Gaelic"
+    },
+    {
+      "code": "ceb_Latn",
+      "name": "Cebuano"
+    },
+    {
+      "code": "ydd_Hebr",
+      "name": "Yiddish"
+    },
+    {
+      "code": "jav_Latn",
+      "name": "Javanese"
+    },
+    {
+      "code": "bak_Cyrl",
+      "name": "Bashkir"
+    },
+    {
+      "code": "pap_Latn",
+      "name": "Papiamento"
+    },
+    {
+      "code": "mri_Latn",
+      "name": "Māori"
+    },
+    {
+      "code": "uig_Arab",
+      "name": "Uyghur"
+    },
+    {
+      "code": "tat_Cyrl",
+      "name": "Tatar"
+    },
+    {
+      "code": "bod_Tibt",
+      "name": "Tibetan"
+    },
+    {
+      "code": "mww_Latn",
+      "name": "White Hmong"
+    },
+    {
+      "code": "hyw_Armn",
+      "name": "Western Armenian"
+    },
+    {
+      "code": "yor_Latn",
+      "name": "Yoruba"
+    },
+    {
+      "code": "zul_Latn",
+      "name": "Zulu"
+    },
+    {
+      "code": "sdh_Arab",
+      "name": "Southern Kurdish"
+    },
+    {
+      "code": "smo_Latn",
+      "name": "Samoan"
+    },
+    {
+      "code": "cos_Latn",
+      "name": "Corsican"
+    },
+    {
+      "code": "hif_Latn",
+      "name": "Fiji Hindi"
+    },
+    {
+      "code": "sun_Latn",
+      "name": "Sundanese"
+    },
+    {
+      "code": "nya_Latn",
+      "name": "Chichewa"
+    },
+    {
+      "code": "ibo_Latn",
+      "name": "Igbo"
+    },
+    {
+      "code": "haw_Latn",
+      "name": "Hawaiian"
+    },
+    {
+      "code": "sot_Latn",
+      "name": "Sesotho"
+    },
+    {
+      "code": "lus_Latn",
+      "name": "Mizo"
+    },
+    {
+      "code": "sna_Latn",
+      "name": "Shona"
+    },
+    {
+      "code": "chv_Cyrl",
+      "name": "Chuvash"
+    },
+    {
+      "code": "azb_Arab",
+      "name": "South Azerbaijani"
+    },
+    {
+      "code": "roh_Latn",
+      "name": "Romansh"
+    },
+    {
+      "code": "run_Latn",
+      "name": "Kirundi"
+    },
+    {
+      "code": "hin_Latn",
+      "name": "Hindi (Latin)"
+    },
+    {
+      "code": "sah_Cyrl",
+      "name": "Yakut"
+    },
+    {
+      "code": "tir_Ethi",
+      "name": "Tigrinya"
+    },
+    {
+      "code": "ast_Latn",
+      "name": "Asturian"
+    },
+    {
+      "code": "oci_Latn",
+      "name": "Occitan"
+    },
+    {
+      "code": "cnh_Latn",
+      "name": "Hakha Chin"
+    },
+    {
+      "code": "sme_Latn",
+      "name": "Northern Sami"
+    },
+    {
+      "code": "nds_Latn",
+      "name": "Low German"
+    },
+    {
+      "code": "oss_Cyrl",
+      "name": "Ossetian"
+    },
+    {
+      "code": "urd_Latn",
+      "name": "Urdu (Latin)"
+    },
+    {
+      "code": "gsw_Latn",
+      "name": "Swiss German"
+    },
+    {
+      "code": "anp_Deva",
+      "name": "Angika"
+    },
+    {
+      "code": "apc_Arab",
+      "name": "Levantine Arabic"
+    },
+    {
+      "code": "gaz_Latn",
+      "name": "Oromo"
+    },
+    {
+      "code": "nap_Latn",
+      "name": "Neapolitan"
+    },
+    {
+      "code": "hsb_Latn",
+      "name": "Upper Sorbian"
+    },
+    {
+      "code": "hil_Latn",
+      "name": "Hiligaynon"
+    },
+    {
+      "code": "kal_Latn",
+      "name": "Greenlandic"
+    }
+  ]
+}

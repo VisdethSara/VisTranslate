@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - VisTranslate</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./chat.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="site-brand" href="./index.html">VisTranslate</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="./index.html">Home</a>
+            <a href="./translate.html">Translate</a>
+            <a href="./chat.html" aria-current="page">Chat</a>
+        </nav>
+    </header>
+
+    <main class="chat-layout" aria-label="AI chat">
+        <div class="chat-toolbar">
+            <div class="chat-title" id="chatTitle">Qwen 3.6 35B · Ollama</div>
+            <button class="clear-chat" id="clearChat" type="button">Clear</button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages" role="log" aria-live="polite">
+            <div class="chat-empty">
+                <p>Ask a question or start a conversation.</p>
+            </div>
+        </div>
+
+        <form class="chat-form" id="chatForm">
+            <textarea class="chat-input" id="chatInput" rows="1"
+                placeholder="Type a message..." aria-label="Message" required></textarea>
+            <button id="chatSend" type="submit">Send</button>
+        </form>
+    </main>
+</body>
+
+</html>
